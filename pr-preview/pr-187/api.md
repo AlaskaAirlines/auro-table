@@ -40,6 +40,8 @@ Shows tabular data, either as a table generated from data you provide or as your
 | --ds-auro-table-alt-row-container-color | Background color of the even-numbered rows. |
 | --ds-auro-table-border-color            | Color of the line below the table header.   |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Generated table
 
@@ -78,14 +80,14 @@ Example:
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/basic-attributes.html) -->
 <!-- The below content is automatically added from ../apiExamples/basic-attributes.html -->
 <auro-table 
-    columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
-    componentData='[
-      {"Activity": "Dance class", "Monday": "5:00pm","Wednesday": "5:00pm" },
-      {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
-      {"Activity": "Team meeting", "Wednesday": "10:00am" },
-      {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
-    ]'
-  >
+  columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
+  componentData='[
+    {"Activity": "Dance class", "Monday": "5:00pm","Wednesday": "5:00pm" },
+    {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
+    {"Activity": "Team meeting", "Wednesday": "10:00am" },
+    {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
+  ]'
+>
 </auro-table>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -93,7 +95,6 @@ Example:
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/basic-attributes.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/basic-attributes.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table 
   columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
   componentData='[
@@ -178,7 +179,6 @@ For more dynamic content, put your own native `<table>` element inside the `auro
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/basic-slot.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/basic-slot.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table&gt;
   &lt;table&gt;
     &lt;thead&gt;
@@ -250,22 +250,21 @@ The `nowrap` attribute keeps table content on a single line instead of wrapping 
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/nowrap.html) -->
 <!-- The below content is automatically added from ../apiExamples/nowrap.html -->
 <auro-table 
-    nowrap
-    columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
-    componentData='[
-      {"Activity": "A very long task name that stays on one line", "Monday": "5:00pm","Wednesday": "5:00pm" },
-      {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
-      {"Activity": "Team meeting", "Wednesday": "10:00am" },
-      {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
-    ]'
-  ></auro-table>
+  nowrap
+  columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
+  componentData='[
+    {"Activity": "A very long task name that stays on one line", "Monday": "5:00pm","Wednesday": "5:00pm" },
+    {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
+    {"Activity": "Team meeting", "Wednesday": "10:00am" },
+    {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
+  ]'
+></auro-table>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
 <auro-accordion alignRight>
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/nowrap.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/nowrap.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table 
   nowrap
   columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
@@ -285,10 +284,10 @@ Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
   --ds-auro-table-alt-row-container-color: var(--ds-basic-color-surface-neutral-subtle, #{v.$ds-basic-color-surface-neutral-subtle});
   --ds-auro-table-border-color: var(--ds-basic-color-border-subtle, #{v.$ds-basic-color-border-subtle});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
