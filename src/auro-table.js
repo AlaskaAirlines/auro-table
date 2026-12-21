@@ -28,7 +28,7 @@ import { classMap } from "lit/directives/class-map.js";
  * ```
  * @summary A table that shows data you provide or styles your own native table markup.
  * @customElement auro-table
- * @slot - Holds your own native `<table>`, which the component styles. Shown only when `columnHeaders` and `componentData` aren't both set to non-empty arrays.
+ * @slot - Holds your own native `<table>`, which the component styles. Shown only when `columnHeaders` and `componentData` aren't both set to non-empty arrays. {@category ui}
  * @cssprop {Color} --ds-auro-table-alt-row-container-color - Background color of the even-numbered rows.
  * @cssprop {Color} --ds-auro-table-border-color - Color of the line below the table header.
  */
@@ -144,6 +144,7 @@ export class AuroTable extends LitElement {
       /**
        * Sets the column headers for a generated table, as an array of strings. Each header must be unique, including blank ones, because it's also the key that matches cells in `componentData`. The table is generated only when `componentData` is also set. Security: headers are inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page.
        * @type {string[]}
+       * @category behavior
        */
       columnHeaders: {
         attribute: "columnheaders",
@@ -154,6 +155,7 @@ export class AuroTable extends LitElement {
       /**
        * Sets the rows of a generated table, as an array of objects. Each object is one row, with `columnHeaders` values as keys and the cell content as values, and a missing key leaves its cell empty. The table is generated only when `columnHeaders` is also set. Security: cell content is inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page.
        * @type {Record<string, string>[]}
+       * @category behavior
        */
       componentData: {
         attribute: "componentdata",
@@ -163,6 +165,7 @@ export class AuroTable extends LitElement {
 
       /**
        * Keeps table content on a single line instead of wrapping it. Applies to both generated and projected tables.
+       * @category ui
        */
       nowrap: {
         type: Boolean,
