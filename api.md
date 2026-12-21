@@ -15,11 +15,11 @@ Shows tabular data, either as a table generated from data you provide or as your
 
 ### Properties and attributes
 
-| Properties    | Attributes    | Modifiers | Type                     | Default | Description                                                                                                                                                                                                                                                                                                                                                                                           |
-| ------------- | ------------- | --------- | ------------------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| columnHeaders | columnheaders |           | string[]                 |         | Sets the column headers for a generated table, as an array of strings. Each header must be unique, including blank ones, because it's also the key that matches cells in `componentData`. The table is generated only when `componentData` is also set. Security: headers are inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page.            |
-| componentData | componentdata |           | Record<string, string>[] |         | Sets the rows of a generated table, as an array of objects. Each object is one row, with `columnHeaders` values as keys and the cell content as values, and a missing key leaves its cell empty. The table is generated only when `columnHeaders` is also set. Security: cell content is inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page. |
-| nowrap        | nowrap        |           | boolean                  |         | Keeps table content on a single line instead of wrapping it. Applies to both generated and projected tables.                                                                                                                                                                                                                                                                                          |
+| Properties    | Attributes    | Modifiers | Type                     | Default | Category | Description                                                                                                                                                                                                                                                                                                                                                                                           |
+| ------------- | ------------- | --------- | ------------------------ | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| columnHeaders | columnheaders |           | string[]                 |         | behavior | Sets the column headers for a generated table, as an array of strings. Each header must be unique, including blank ones, because it's also the key that matches cells in `componentData`. The table is generated only when `componentData` is also set. Security: headers are inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page.            |
+| componentData | componentdata |           | Record<string, string>[] |         | behavior | Sets the rows of a generated table, as an array of objects. Each object is one row, with `columnHeaders` values as keys and the cell content as values, and a missing key leaves its cell empty. The table is generated only when `columnHeaders` is also set. Security: cell content is inserted as HTML, without sanitization, so don't pass untrusted input, because it can run code in your page. |
+| nowrap        | nowrap        |           | boolean                  |         | ui       | Keeps table content on a single line instead of wrapping it. Applies to both generated and projected tables.                                                                                                                                                                                                                                                                                          |
 
 ### Methods
 
@@ -29,9 +29,9 @@ Shows tabular data, either as a table generated from data you provide or as your
 
 ### Slots
 
-| Name      | Description                                                                                                                                           |
-| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| (default) | Holds your own native `<table>`, which the component styles. Shown only when `columnHeaders` and `componentData` aren't both set to non-empty arrays. |
+| Name      | Category | Description                                                                                                                                           |
+| --------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | Holds your own native `<table>`, which the component styles. Shown only when `columnHeaders` and `componentData` aren't both set to non-empty arrays. |
 
 ### CSS custom properties
 
@@ -40,6 +40,8 @@ Shows tabular data, either as a table generated from data you provide or as your
 | --ds-auro-table-alt-row-container-color | Background color of the even-numbered rows. |
 | --ds-auro-table-border-color            | Color of the line below the table header.   |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Generated table
 
@@ -78,14 +80,14 @@ Example:
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/basic-attributes.html) -->
 <!-- The below content is automatically added from ../apiExamples/basic-attributes.html -->
 <auro-table 
-    columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
-    componentData='[
-      {"Activity": "Dance class", "Monday": "5:00pm","Wednesday": "5:00pm" },
-      {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
-      {"Activity": "Team meeting", "Wednesday": "10:00am" },
-      {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
-    ]'
-  >
+  columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
+  componentData='[
+    {"Activity": "Dance class", "Monday": "5:00pm","Wednesday": "5:00pm" },
+    {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
+    {"Activity": "Team meeting", "Wednesday": "10:00am" },
+    {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
+  ]'
+>
 </auro-table>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -93,7 +95,6 @@ Example:
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/basic-attributes.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/basic-attributes.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table 
   columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
   componentData='[
@@ -178,7 +179,6 @@ For more dynamic content, put your own native `<table>` element inside the `auro
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/basic-slot.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/basic-slot.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table&gt;
   &lt;table&gt;
     &lt;thead&gt;
@@ -250,22 +250,21 @@ The `nowrap` attribute keeps table content on a single line instead of wrapping 
 <!-- AURO-GENERATED-CONTENT:START (FILE:src=../apiExamples/nowrap.html) -->
 <!-- The below content is automatically added from ../apiExamples/nowrap.html -->
 <auro-table 
-    nowrap
-    columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
-    componentData='[
-      {"Activity": "A very long task name that stays on one line", "Monday": "5:00pm","Wednesday": "5:00pm" },
-      {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
-      {"Activity": "Team meeting", "Wednesday": "10:00am" },
-      {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
-    ]'
-  ></auro-table>
+  nowrap
+  columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
+  componentData='[
+    {"Activity": "A very long task name that stays on one line", "Monday": "5:00pm","Wednesday": "5:00pm" },
+    {"Activity": "Night classes", "Thursday": "7:00pm","Friday": "7:00pm" },
+    {"Activity": "Team meeting", "Wednesday": "10:00am" },
+    {"Activity": "Morning workout", "Monday": "8:00am", "Tuesday": "8:00am", "Wednesday": "8:00am", "Thursday": "8:00am", "Friday": "8:00am" }
+  ]'
+></auro-table>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
 <auro-accordion alignRight>
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/nowrap.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/nowrap.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-table 
   nowrap
   columnHeaders='["Activity","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]' 
@@ -285,10 +284,10 @@ Restyle the component by changing the values of the following tokens.
 
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../src/styles/tokens.scss) -->
 <!-- The below code snippet is automatically added from ./../src/styles/tokens.scss -->
-
 <pre class="language-scss"><code class="language-scss">@use "@aurodesignsystem/design-tokens/dist/themes/alaska/SCSSVariables--alaska" as v;
 &#10;:host {
   --ds-auro-table-alt-row-container-color: var(--ds-basic-color-surface-neutral-subtle, #{v.$ds-basic-color-surface-neutral-subtle});
   --ds-auro-table-border-color: var(--ds-basic-color-border-subtle, #{v.$ds-basic-color-border-subtle});
 }</code></pre>
+<!-- AURO-GENERATED-CONTENT:END -->
 <!-- AURO-GENERATED-CONTENT:END -->
